@@ -1,0 +1,114 @@
+#container{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: cornsilk;
+}
+#left{
+    position: absolute;
+    width: 60%;
+    height: 100%;
+    background-color: cornsilk;
+}
+#right{
+    position: absolute;
+    width: 40%;
+    height: 80%;
+    left: 40%;
+    background-image: url(images/bg.png);
+    background-size: cover;
+    background-color: cornsilk;
+    margin-top: 8.9%;
+}
+#logo{
+    position: absolute;
+    margin-top: 1%;
+    margin-left: 3%;
+    width: 5%;
+}
+.dan{
+    position: absolute;
+    font-size: medium;
+    margin-top: 1%;
+    margin-left: 14%;
+}
+.fo{
+    position: absolute;
+    font-size: medium;
+    margin-top: 1%;
+    margin-left: 21%;
+}
+.dax{
+    position: absolute;
+    font-size: medium;
+    margin-top: 1%;
+    margin-left: 28%;
+}
+.daj{
+    position: absolute;
+    font-size: medium;
+    margin-top: 1%;
+    margin-left: 35%;
+}
+.log{
+    position: absolute;
+    font-size: medium;
+    margin-top: 1%;
+    width: 10%;
+    padding: 6px;
+    margin-left: 80%;
+    background-color: red;
+    outline: none;
+    border: none;
+}
+.fancy{
+    position: absolute;
+    color: darkred;
+    font-size: 69px;
+    margin-left: 13%;
+    margin-top: 16%;
+}
+.fancy2{
+    position: absolute;
+    color: darkred;
+    font-size: 68px;
+    margin-left: 13%;
+    margin-top: 21%;
+}
+.fancy3{
+    position: absolute;
+    color: darkred;
+    font-size: 67px;
+    margin-left: 13%;
+    margin-top: 26%;
+}
+.opiu{
+    position: absolute;
+    margin-left: 13%;
+    margin-top: 32%;
+    font-size: 16px;
+}
+.vaw{
+    position: absolute;
+    margin-left: 13%;
+    margin-top: 37%;
+    padding: 8px;
+    outline: none;
+    border: none;
+    width: 10%;
+    background-color: red;
+    font-size: small;
+}
+.vaw2{
+    position: absolute;
+    margin-left: 24%;
+    margin-top: 37%;
+    padding: 8px;
+    outline: none;
+    border: none;
+    width: 10%;
+    background-color: cornsilk;
+    font-size: small;
+}
